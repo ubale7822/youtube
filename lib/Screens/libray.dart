@@ -1,22 +1,16 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_application_1/color/app_color.dart';
-
 import 'package:flutter_application_1/routes/app_routes.dart';
 import 'package:get/get.dart';
 import 'package:get/get_core/src/get_main.dart';
 
-class Libray extends StatefulWidget {
+class Libray extends StatelessWidget {
   const Libray({super.key});
 
   @override
-  State<Libray> createState() => _LibrayState();
-}
-
-class _LibrayState extends State<Libray> {
-  @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Colors.black,
+ backgroundColor: Colors.black,
 
       appBar: AppBar(
         backgroundColor: Colors.black,
@@ -476,3 +470,5 @@ class _LibrayState extends State<Libray> {
     );
   }
 }
+
+  

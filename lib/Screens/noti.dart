@@ -1,18 +1,14 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_application_1/color/app_color.dart';
 
-class Noti extends StatefulWidget {
+class Noti extends StatelessWidget {
   const Noti({super.key});
 
   @override
-  State<Noti> createState() => _NotiState();
-}
-
-class _NotiState extends State<Noti> {
-  @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: AppColor.secondarycolor,
+
+    backgroundColor: AppColor.secondarycolor,
       appBar: AppBar(
         backgroundColor: AppColor.secondarycolor,
         leading: IconButton(
@@ -410,3 +406,5 @@ class _NotiState extends State<Noti> {
     );
   }
 }
+
+

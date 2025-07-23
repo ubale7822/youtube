@@ -33,7 +33,7 @@ class MyApp extends StatelessWidget {
 
       initialRoute: '/',
       routes: {
-      '/': (context)=>Tabs (),
+      '/': (context)=>Loginscreen(),
       '/loginscreen': (context)=>Loginscreen() ,
       '/shorts':  (context)=> Shorts(),
       '/tabs': (context)=> Tabs(),

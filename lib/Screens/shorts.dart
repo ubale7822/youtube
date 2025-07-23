@@ -49,7 +49,7 @@ class Shorts extends StatelessWidget {
             
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              SizedBox(height: 500),
+              SizedBox(height: 580),
               Row(
                 children: [
                   Container(
@@ -102,7 +102,7 @@ class Shorts extends StatelessWidget {
                     onPressed: () {
                       Get.snackbar("title", "Disney channel",backgroundColor: Colors.blue,duration: Duration(seconds: 10,));
                       thiscontroller.changevalue();
-                    },
+                    }, 
                     child: Text(thiscontroller.mytext.value),
                   ),
                 ],
@@ -111,7 +111,7 @@ class Shorts extends StatelessWidget {
               Row(
                 crossAxisAlignment: CrossAxisAlignment.end,
                 children: [
-                  SizedBox(width: 350),
+                  SizedBox(width:350)  ,
                   Container(
                     height: 30,
                     width: 30,

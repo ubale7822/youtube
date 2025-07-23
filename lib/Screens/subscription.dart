@@ -1,20 +1,16 @@
+// 
 import 'package:flutter/material.dart';
 import 'package:flutter_application_1/color/app_color.dart';
-
 import 'package:flutter_application_1/routes/app_routes.dart';
 import 'package:get/get.dart';
 import 'package:get/get_core/src/get_main.dart';
 
-class Subscription extends StatefulWidget {
+class Subscription extends StatelessWidget {
   const Subscription({super.key});
 
   @override
-  State<Subscription> createState() => _SubscriptionState();
-}
-
-class _SubscriptionState extends State<Subscription> {
-  @override
   Widget build(BuildContext context) {
+   
     return Scaffold(
       backgroundColor: AppColor.secondarycolor,
       appBar: AppBar(

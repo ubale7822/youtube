@@ -1,47 +1,26 @@
-import 'package:flutter/material.dart';
-import 'package:flutter_application_1/Screens/Practice_Hp.dart';
-import 'package:flutter_application_1/Screens/libray.dart';
-import 'package:flutter_application_1/Screens/subscription.dart';
-//import 'package:flutter_application_1/screens/library.dart';
-import 'package:flutter_application_1/screens/shorts.dart';
-//import 'package:flutter_application_1/screens/youtube.dart';
 
-class Tabs extends StatefulWidget {
-  const Tabs({super.key});
+   
+   
+   import 'package:flutter/material.dart';
+import 'package:flutter_application_1/controller/tabs_controller.dart';
+import 'package:get/get.dart';
+import 'package:get/get_core/src/get_main.dart';
 
-  @override
-  State<Tabs> createState() => _TabsState();
-}
-
-class _TabsState extends State<Tabs> {
-  int _selectedIndex = 0;
-  final List<Widget> _Screens = [
-    PracticeHp(),
-    Shorts(),
-
-    Center(
-      child: Icon(Icons.add_circle_outline, size: 80, color: Colors.black),
-    ),
-    Subscription(),
-    Libray(),
-  ];
-
-  void _onItemTapped(int index) {
-    setState(() {
-      _selectedIndex = index;
-    });
-  }
+class Tabs extends StatelessWidget {
+  final TabsController tbcontroller =Get.put(TabsController());
+  Tabs({super.key});
 
   @override
   Widget build(BuildContext context) {
+   
     return Scaffold(
-      body: _Screens[_selectedIndex],
+      body: tbcontroller.Screens[tbcontroller.selectedIndex.value],
       bottomNavigationBar: BottomNavigationBar(
         backgroundColor: Colors.black,
         selectedIconTheme: IconThemeData(color: Colors.white),
         selectedItemColor: Colors.white,
-        currentIndex: _selectedIndex,
-        onTap: _onItemTapped,
+        currentIndex: tbcontroller.selectedIndex.value,
+        onTap: tbcontroller.onItemTapped,
         type: BottomNavigationBarType.fixed,
         unselectedItemColor: Colors.grey,
         items: const [

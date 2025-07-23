@@ -1,27 +1,17 @@
-
-
 import 'package:flutter/material.dart';
 import 'package:flutter_application_1/color/app_color.dart';
 
-class Forgetscreen extends StatefulWidget {
-  const Forgetscreen({super.key});
+class Forgetscreen extends StatelessWidget {
+   Forgetscreen({super.key});
+  final TextEditingController emailCtrl=TextEditingController();
+void _popup(){
 
-  @override
-  State<Forgetscreen> createState() => _ForgetscreenState();
-}
-
-class _ForgetscreenState extends State<Forgetscreen> {
-  final TextEditingController emailCtrl = TextEditingController();
-
-  @override
-  void _popup(){
-
-    ScaffoldMessenger.of(context,).showSnackBar(SnackBar(content: Text("reset link send")));
+    //ScaffoldMessenger.of(context,).showSnackBar(SnackBar(content: Text("reset link send")));
   }
+  @override
   Widget build(BuildContext context) {
     return Scaffold(
-      
-      appBar: AppBar(
+ appBar: AppBar(
              backgroundColor: Colors.black,
         leading: Icon(Icons.arrow_back,color: Colors.white,),
         title: Text("Forget password",style: TextStyle(color: Colors.white),),
@@ -44,7 +34,7 @@ class _ForgetscreenState extends State<Forgetscreen> {
                 
                ),),
                SizedBox(height: 20,),
-               Text(" enter your email  address and we'll send you a link to reset your password",style: TextStyle(fontSize: 17,color: AppColor.secondarycolor),),
+               Text(" enter your email  address and we'll send you a link to reset your password",style: TextStyle(fontSize: 17,color:Colors.white),),
                 
                 SizedBox(height: 20,), 
               TextFormField(
@@ -88,3 +78,4 @@ class _ForgetscreenState extends State<Forgetscreen> {
     );
   }
 }
+   

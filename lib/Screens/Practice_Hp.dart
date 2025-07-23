@@ -4,19 +4,14 @@ import 'package:flutter_application_1/routes/app_routes.dart';
 import 'package:get/get.dart';
 import 'package:get/get_core/src/get_main.dart';
 
-class PracticeHp extends StatefulWidget {
+class PracticeHp extends StatelessWidget {
   const PracticeHp({super.key});
 
   @override
-  State<PracticeHp> createState() => _PracticeHpState();
-}
-
-class _PracticeHpState extends State<PracticeHp> {
-  @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: AppColor.secondarycolor,
 
+    backgroundColor: AppColor.secondarycolor,
       appBar: AppBar(
         leading: Image.network(
           "https://i.pinimg.com/736x/c5/ff/22/c5ff22ac0aee7fd814ec134d56ac3bbc.jpg",

@@ -1,21 +1,16 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_application_1/color/app_color.dart';
 
-class Account extends StatefulWidget {
-  const Account({super.key});
-
-  @override
-  State<Account> createState() => _AccountState();
-}
-
-class _AccountState extends State<Account> {
-  final TextEditingController userctrl = TextEditingController();
-  final TextEditingController emailCtrl= TextEditingController();
-  final TextEditingController passwordCtrl= TextEditingController();
+class Account extends StatelessWidget {
+ Account({super.key});
+   final TextEditingController userctrl=TextEditingController();
+   final TextEditingController emailCtrl=TextEditingController();
+   final TextEditingController passwordCtrl=TextEditingController();
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Colors.black,
+
+   backgroundColor: Colors.black,
       appBar: AppBar(
         backgroundColor: Colors.black,
 
